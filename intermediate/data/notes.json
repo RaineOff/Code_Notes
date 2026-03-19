@@ -1,0 +1,14 @@
+[
+    {
+        "title": "Python loop",
+        "content": "for i in range(10): print(i)",
+        "language": "python",
+        "created_date": "2026-03-19 12:00"
+    },
+    {
+        "title": "Заметка1",
+        "content": "print(\"Hello world!\")\n",
+        "language": "",
+        "created_date": "2026-03-19 20:48"
+    }
+]
