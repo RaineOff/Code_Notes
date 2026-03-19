@@ -1,6 +1,5 @@
 import tkinter as tk
 
-
 class EditorWidget:
 
     def __init__(self, parent):

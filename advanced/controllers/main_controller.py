@@ -3,7 +3,6 @@ from advanced.storage.database import Database
 from advanced.storage.file_handler import FileHandler
 from advanced.services.note_manager import NoteManager
 
-
 class MainController:
 
     def __init__(self):
